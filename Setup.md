@@ -13,3 +13,8 @@ Creates a new wasteof-client instance. Parameters:
 `wasteof.logout()`
 Deletes the current session. Parameters:
 * none
+
+## Logout
+`wasteof.getCurrentSession()`
+Gets data about the current session. Parameters:
+* none
