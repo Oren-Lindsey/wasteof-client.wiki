@@ -5,6 +5,6 @@ Creates a new wasteofclient. Parameters:
 * `password` Required
 
 # Login
-`login()`
+`wasteof.login()`
 Creates a new wasteof-client instance. Parameters:
 * none
