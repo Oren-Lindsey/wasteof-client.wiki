@@ -1,5 +1,5 @@
 # Create instance
-`let wasteof = new wasteofclient("jeffalo", pass)`
+`let wasteof = new wasteofclient(username, password)`
 Creates a new wasteofclient. Parameters:
 * `username` Required
 * `password` Required
