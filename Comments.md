@@ -13,7 +13,7 @@
 * `id` Id of comment to get
 
 ## Get comments on a post
-`wasteof.getCommentsOnPost(id, page)` Gets comments on a post. Parameters:
+`wasteof.getCommentsOfPost(id, page)` Gets comments on a post. Parameters:
 * `id` Id of post to get
 * `page` Page of comments to get
 
