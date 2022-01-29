@@ -21,6 +21,11 @@
 `wasteof.toggleLove(id)` Toggles whether or not a post is loved. Parameters:
 * `id` Id of post to love
 
+## Post and love
+`wasteof.postAndLove(content, repost)` Make a new post and then love it. Parameters:
+* `content` Can be html or plain text
+* `repost` Id of post to repost
+
 ## Pin a post
 `wasteof.pinPost(id)` Pins a post. Parameters:
 * `id` Id of post to pin
@@ -29,7 +34,7 @@
 `wasteof.unpinPost(id)` Unpins a post. Parameters:
 * `id` Id of post to unpin
 
-## Unpin a post
+## Get post data
 `wasteof.getPostData(id)` Get data about a post. Parameters:
 * `id` Id of post to get
 
