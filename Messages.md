@@ -5,6 +5,9 @@
 ## Get unread messages
 `wasteof.getUnreadMessages()` Gets your unread messages. Parameters:
 * None
+## Get admin messages
+`wasteof.getAdminMessages()` Gets admin messages, read and unread. Parameters:
+* None
 
 ## Get messages count
 `wasteof.getMessagesCount()` Gets the number of your messages. Parameters:
