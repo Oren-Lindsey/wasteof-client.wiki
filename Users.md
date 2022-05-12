@@ -37,7 +37,7 @@
 * `username` Username to get
 
 ## Make wall comment
-`wasteof.makeWallComment(content, username, parent)` Posts on a user's wall. Parameters:
+`wasteof.postWallComment(content, username, parent)` Posts on a user's wall. Parameters:
 * `content` Can be html or plain text
 * `username` User page to post on
 * `parent` Comment to reply to. Set to null for none
