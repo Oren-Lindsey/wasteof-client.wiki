@@ -14,7 +14,7 @@
 * `reason` Reason why the post should be reported
 
 ## Delete post
-`wasteof.reportPost(id)` Deletes one of your posts. Parameters:
+`wasteof.deletePost(id)` Deletes one of your posts. Parameters:
 * `id` Id of post to delete
 
 ## Love post
